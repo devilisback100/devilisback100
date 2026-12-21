@@ -110,7 +110,7 @@ Browser extension for page-aware note taking and knowledge management.
 - Graph visualization system
 - Persistent IndexedDB storage
 
-**Stack:** React • TypeScript • CRXJS • Dexie
+**Stack:** React • TypeScript  • Dexie
 
 ---
 
